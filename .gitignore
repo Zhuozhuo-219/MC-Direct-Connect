@@ -1,0 +1,8 @@
+# Local data only. Allowlist source files in this small tool.
+/*
+!/.gitignore
+!/LICENSE
+!/README.md
+!/mcdiag.py
+!/test_mcdiag.py
+!/DIAGNOSTICS.md
